@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Page</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        background-color: rgb(19, 89, 89);
+        height: 100vh; 
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        padding: 100px;
+      }
+      div {
+        background-color: aliceblue;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        height: 400px;
+        width: 600px;
+      }
+      h1{
+        margin-top: 40px;
+        margin-bottom: 40px;
+      }
+      input {
+
+        margin: 10px;
+        padding: 15px;
+        border: none;
+        background-color: transparent;
+        border-bottom: 2px solid black;
+        outline: none;
+        width: 10cm;
+      }
+      a{
+        margin-top: 70px;
+        text-align: center;
+      }
+      a:hover{
+        color:orangered;
+        cursor: pointer;
+      }
+     .btn{
+        display: flex;
+        flex-direction: row;
+        margin-top: 100.3px;
+        justify-content:space-between;
+     }
+     .register{
+        height: 75px;
+        width: 299px;
+        background-color: #d1dede;
+        color: black;
+        font-weight:bold;
+        border: none;
+     }
+      .sign{
+        height: 75px;
+        width: 299px;
+        background-color: #2e4057;
+        color: white;
+        font-weight:bold;
+        border: none;
+     }
+     .container{
+        display: flex;
+        align-items:center;
+        justify-content: center;
+        margin-top: 30px;
+     }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+     <div class="container">
+         <h1>Login</h1>
+      <input type="text" placeholder="EMAIL" />
+      <input type="password" placeholder="PASSWORD" />
+      <a herf="#">Forgot Your password?</a>
+     </div>
+      <div class="btn">
+        <button class="register">REGISTER</button>
+        <button class="sign">SIGN IN</button>
+      </div>
+    </div>
+    <script></script>
+  </body>
+</html>
